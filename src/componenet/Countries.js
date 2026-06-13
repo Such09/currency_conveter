@@ -1,0 +1,21 @@
+export const currencyCodes = [
+    "INR", "USD", "JPY", "CNY", "GBP",
+    "EUR", "CAD", "AUD", "CHF", "RUB",
+    "KRW", "SGD", "NZD", "PKR", "BDT",
+    "LKR", "NPR", "BTN", "AFN", "AED",
+    "SAR", "QAR", "KWD", "OMR", "BHD",
+    "TRY", "IRR", "IQD", "ILS", "THB",
+    "MYR", "IDR", "PHP", "VND", "MMK",
+    "KHR", "LAK", "MNT", "BRL", "ARS",
+    "CLP", "COP", "PEN", "VES", "MXN",
+    "CUP", "JMD", "DOP", "ZAR", "NGN",
+    "KES", "GHS", "EGP", "MAD", "DZD",
+    "TND", "ETB", "UGX", "TZS", "ZMW",
+    "ZWL", "BWP", "NAD", "AOA", "PLN",
+    "CZK", "HUF", "RON", "BGN", "RSD",
+    "UAH", "BYN", "NOK", "SEK", "DKK",
+    "ISK", "AMD", "GEL", "AZN", "KZT",
+    "UZS", "TMT", "KGS", "TJS", "FJD",
+    "PGK", "WST", "TOP", "HRK", "ALL",
+    "BAM", "MKD", "MDL", "LBP", "SYP"
+]
